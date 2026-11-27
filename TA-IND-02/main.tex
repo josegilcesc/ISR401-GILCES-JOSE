@@ -1,0 +1,121 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage[a4paper,top=2.5cm,bottom=2.3cm,left=2.2cm,right=2.2cm,headheight=28pt]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{colortbl}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage[most]{tcolorbox}
+\usepackage{csquotes}
+\usepackage[backend=biber,style=ieee]{biblatex}
+\usepackage[hidelinks]{hyperref}
+
+\addbibresource{referencias.bib}
+
+% Paleta institucional UTEQ
+\definecolor{uteqgreen}{HTML}{0B7A3B}
+\definecolor{uteqdark}{HTML}{075C2C}
+\definecolor{rowgray}{HTML}{F2F4F3}
+\definecolor{boxbg}{HTML}{F7F9F8}
+
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\thdr}[1]{\cellcolor{uteqgreen}\textcolor{white}{\textbf{#1}}}
+
+% Encabezado y pie de pagina
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\footnotesize UTEQ $\cdot$ Ingenier\'ia de Requerimientos (ISR-401) $\cdot$ SPA 2026--2027}
+\rhead{\footnotesize TA-IND-02}
+\lfoot{\footnotesize Dominio 6: Asociaci\'on de productores de cacao}
+\rfoot{\footnotesize P\'agina \thepage\ de \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{3em}
+\renewcommand{\arraystretch}{1.18}
+
+\begin{document}
+
+% ==============================================================================
+% PORTADA Y DATOS INFORMATIVOS (INDIVIDUAL --- SEMANA 5)
+% ==============================================================================
+\begin{titlepage}
+    \centering
+    \vspace*{0.5cm}
+    {\Large\textbf{\textcolor{uteqdark}{UNIVERSIDAD T\'ECNICA ESTATAL DE QUEVEDO}}}\\[0.2cm]
+    {\large Facultad de Ciencias de la Computaci\'on}\\[0.15cm]
+    {\large Carrera de Ingenier\'ia de Software}\\[0.7cm]
+
+    \textcolor{uteqgreen}{\rule{\linewidth}{1.5pt}}\\[0.45cm]
+    {\LARGE\textbf{ACTIVIDAD SUMATIVA: TA-IND-02}}\\[0.25cm]
+    {\Large Trabajo Individual: Priorizaci\'on de Requisitos con MoSCoW, Kano y Votaci\'on Ponderada}\\[0.45cm]
+    \textcolor{uteqgreen}{\rule{\linewidth}{1.5pt}}\\[0.8cm]
+
+    \begin{tcolorbox}[colback=boxbg,colframe=uteqgreen,boxrule=0.8pt,arc=2mm,title={\textbf{Dominio Asignado por Sorteo (N.\textsuperscript{o} 6)}}]
+        \centering
+        \textbf{Asociaci\'on de productores de cacao: acopio y pagos}
+    \end{tcolorbox}
+
+    \vspace{0.6cm}
+
+    \noindent\begin{tabularx}{\linewidth}{|p{0.30\linewidth}|Y|}
+        \hline
+        \thdr{Campo} & \thdr{Detalle}\\
+        \hline
+        Asignatura & Ingenier\'ia de Requerimientos (ISR-401) --- 4.\textsuperscript{o} Nivel, Paralelo B\\
+        \hline
+        \rowcolor{rowgray} Docente & Gleiston Cicer\'on Guerrero Ulloa, PhD (\texttt{gguerrero@uteq.edu.ec})\\
+        \hline
+        Unidad y semana & Unidad 2. Elicitaci\'on y An\'alisis de Requisitos (Semana 5)\\
+        \hline
+        \rowcolor{rowgray} Tipo y componente & Trabajo aut\'onomo individual (0,75 puntos del corte 1)\\
+        \hline
+        Formativa vinculada & \texttt{FORM-SIM-01} (requisito cumplido)\\
+        \hline
+        \rowcolor{rowgray} Estudiante & \textbf{Gilces Carranza Jos\'e Ignacio}\\
+        \hline
+        C\'edula y correo & C.I. 1251059240 --- \texttt{jgilcesc3@uteq.edu.ec}\\
+        \hline
+        \rowcolor{rowgray} Repositorio personal & \texttt{ISR401-GILCES-JOSE} (carpeta \texttt{TA-IND-02/})\\
+        \hline
+        Fecha l\'imite de cierre & S\'abado 28 de noviembre de 2026, a las 23:59\\
+        \hline
+    \end{tabularx}
+
+    \vfill
+    {\normalsize Quevedo, Los R\'ios, Ecuador}\\
+    {\normalsize Noviembre de 2026}
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+% ==============================================================================
+% SECCIONES MODULARES
+% ==============================================================================
+\input{secciones/01_introduccion}
+\input{secciones/02_fundamentacion}
+% \input{secciones/03_requisitos_funcionales} % Pendiente (Dia 1 - Commit 02)
+% \input{secciones/04_requisitos_calidad} % Pendiente (Dia 1 - Commit 02)
+% \input{secciones/05_moscow} % Pendiente (Dia 2 - Commit 03)
+% \input{secciones/06_instrumento_kano} % Pendiente (Dia 2 - Commit 03)
+% \input{secciones/07_instrumento_votacion_etica} % Pendiente (Dia 2 - Commit 03)
+% \input{secciones/08_resultados_spearman} % Pendiente (Dia 2 - Commit 04)
+% \input{secciones/09_manifiesto_y_ia} % Pendiente (Dia 3 - Commit 05)
+
+\newpage
+\printbibliography[heading=bibintoc,title={Referencias}]
+
+\end{document}
