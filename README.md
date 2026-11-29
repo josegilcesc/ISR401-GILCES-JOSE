@@ -1,10 +1,10 @@
 # ISR401 — Ingeniería de Requerimientos
 
-Repositorio académico individual para el desarrollo, control de versiones y entrega de actividades formativas, sumativas y artefactos de la asignatura **Ingeniería de Requerimientos (ISR-401)**, correspondiente a la carrera de Software de la Universidad Técnica Estatal de Quevedo (UTEQ).
+Repositorio académico individual para el desarrollo, control de versiones y entrega de actividades formativas, sumativas y artefactos de la asignatura **Ingeniería de Requerimientos (ISR-401)**, correspondiente a la carrera de Ingeniería de Software de la Universidad Técnica Estatal de Quevedo (UTEQ).
 
 ---
 
-## 📌 Datos Informativos
+## Datos Informativos
 
 - **Institución:** Universidad Técnica Estatal de Quevedo (UTEQ)
 - **Facultad:** Facultad de Ciencias de la Computación
@@ -12,24 +12,46 @@ Repositorio académico individual para el desarrollo, control de versiones y ent
 - **Asignatura:** Ingeniería de Requerimientos (ISR-401)
 - **Nivel / Paralelo:** 4.º Nivel — Paralelo «B»
 - **Periodo Académico:** Segundo Periodo Académico Ordinario (SPA) 2026–2027
-- **Docente:** Prof. Gleiston Cicerón Guerrero Ulloa, PhD (gguerrero@uteq.edu.ec)
+- **Docente:** Prof. Gleiston Cicerón Guerrero Ulloa, PhD (`gguerrero@uteq.edu.ec`)
 - **Estudiante:** José Ignacio Gilces Carranza
 - **URL del Repositorio:** https://github.com/josegilcesc/ISR401-GILCES-JOSE
 
 ---
 
-## 📂 Estructura del Repositorio
+## Estructura del Repositorio
 
-El contenido evaluable se organiza de acuerdo con los componentes del sistema de evaluación del encuadre (Gestión de Aula, Trabajo Autónomo y Evaluaciones):
+Cada actividad entregada se ubica en su carpeta correspondiente respetando las rutas exigidas por cada guía de evaluación y por el encuadre de la asignatura:
 
 ```text
 ISR401-GILCES-JOSE/
 ├── README.md                          # Documentación e instrucciones de reproducción
-├── .gitignore                         # Exclusión de binarios temporales y auxiliares de LaTeX
+├── .gitignore                         # Exclusión de archivos temporales y auxiliares de LaTeX
 │
-├── 01_Trabajo_Autonomo/               # Componente TA
+├── EV-PRAC-01/                        # Evaluación de la Unidad I (Caso ALERTARÍO)
+│   ├── main.tex                       # Transcripción fiel de la prueba escrita a mano
+│   ├── main.pdf                       # PDF compilado desde main.tex
+│   ├── referencias.bib                # Bibliografía utilizada en la plantilla
+│   ├── logoband.png                   # Recurso gráfico institucional de la portada
+│   └── evidencias/                    # Fotografías originales de las hojas escritas a mano
+│       ├── hoja-01.jpg
+│       ├── hoja-02.jpg
+│       ├── hoja-03.jpg
+│       └── hoja-04.jpg
+│
+├── TA-IND-02/                         # Trabajo individual: priorización (Dominio N.º 6 - Cacao)
+│   ├── main.tex                       # Informe principal en LaTeX
+│   ├── main.pdf                       # PDF compilado desde main.tex
+│   ├── referencias.bib                # Bibliografía en estilo IEEE (biblatex)
+│   ├── secciones/                     # Secciones modulares del informe (.tex)
+│   ├── datos/                         # Datos crudos (CSV) y script reproducible de cálculos
+│   │   ├── kano_respuestas.csv
+│   │   ├── votacion_ponderada.csv
+│   │   └── calculos_priorizacion.py
+│   └── evidencias/
+│       └── MANIFIESTO.md              # Registro anonimizado y huellas SHA-256 (LOPDP)
+│
+├── 01_Trabajo_Autonomo/               # Otras entregas del componente TA
 │   ├── TA-IND-01/                     # IEEE 29148 y tipos de requisitos
-│   ├── TA-IND-02/                     # Priorización (MoSCoW, Kano, ponderada)
 │   ├── TA-IND-03/                     # Modelos de datos, función y comportamiento
 │   └── TA-IND-04/                     # Matriz de trazabilidad y análisis de impacto
 │
@@ -46,53 +68,59 @@ ISR401-GILCES-JOSE/
 │   ├── TA-PFC-E3/                     # Entrega 3: ERS (IEEE 29148), UML e inspección
 │   └── TA-PFC-E4/                     # Entrega final: ERS validado, backlog y métricas
 │
-├── 04_Evaluaciones/                   # Componente EV (Exámenes y pruebas prácticas)
-│   ├── EV-SUM-02_U2/
-│   ├── EV-SUM-03_U3/
-│   ├── EV-SUM-04_U4/
-│   └── EV-SUM-05_U5/
-│
-└── EV-PRAC-01/                        # Evaluación de la Unidad I (Caso ALERTARÍO)
-    ├── main.tex                       # Transcripción fiel de la prueba escrita a mano
-    ├── main.pdf                       # PDF compilado desde main.tex
-    ├── referencias.bib                # Bibliografía utilizada en la plantilla
-    ├── logoband.png                   # Recurso gráfico institucional de la portada
-    └── evidencias/                    # Fotografías originales de las hojas escritas a mano
-        ├── hoja-01.jpg
-        └── hoja-02.jpg
-        └── hoja-03.jpg
-        └── hoja-04.jpg
-
+└── 04_Evaluaciones/                   # Componente EV (Evaluaciones de unidades posteriores)
+    ├── EV-SUM-02_U2/
+    ├── EV-SUM-03_U3/
+    ├── EV-SUM-04_U4/
+    └── EV-SUM-05_U5/
 ```
 
-> **Nota:** Cada subdirectorio de actividad contiene sus respectivos archivos fuente `.tex`, archivo de bibliografía `.bib`, carpeta `figures/` o `evidencias/` (cuando aplique) y el documento final compilado `.pdf`.
+> **Nota:** Cada carpeta de actividad contiene sus archivos fuente `.tex`, bibliografía `.bib`, datos o evidencias anonimizadas (cuando aplica) y el archivo final compilado `main.pdf`.
 
 ---
 
-## ⚙️ Reproducibilidad y Compilación en LaTeX
+## Reproducibilidad y Compilación en LaTeX
 
-Conforme a la norma de entrega y al **Criterio de Piso P2**, todo informe y evaluación debe poder regenerarse fielmente clonando el repositorio y ejecutando la compilación.
+Conforme a las normas de entrega y al **Criterio de Piso P2**, cada documento PDF puede regenerarse clonando el repositorio y ejecutando la secuencia de compilación documentada para su actividad.
 
-### 1. Compilación de Informes Generales (`biblatex` + `biber`)
-- **Distribución recomendada:** TeX Live 2024+, MiKTeX o MacTeX.
-- **Compilador:** `pdflatex`
-- **Gestor bibliográfico:** `biber`
-- **Paquetes clave:** `biblatex` (estilo `ieee`), `geometry`, `graphicx`, `booktabs`, `hyperref`, `amsmath`, `microtype`, `csquotes`.
+### 1. Actividad Sumativa `TA-IND-02` (Priorización de Requisitos)
+
+- **Dominio asignado (Sorteo N.º 6):** Asociación de productores de cacao: acopio y pagos
+- **Archivo principal:** `TA-IND-02/main.tex`
+- **PDF generado:** `TA-IND-02/main.pdf`
+- **Datos y cálculos reproducibles:** `TA-IND-02/datos/kano_respuestas.csv`, `TA-IND-02/datos/votacion_ponderada.csv`, `TA-IND-02/datos/calculos_priorizacion.py`
+- **Manifiesto de evidencias privadas (LOPDP):** `TA-IND-02/evidencias/MANIFIESTO.md`
+- **Compilador LaTeX:** `pdflatex` (TeX Live 2024+ o MiKTeX actualizado)
+- **Gestor bibliográfico:** `biber` (`biblatex` con estilo `ieee`)
+- **Paquetes LaTeX requeridos:** `inputenc`, `fontenc`, `lmodern`, `babel` (`spanish`, `es-tabla`), `geometry`, `microtype`, `amsmath`, `array`, `tabularx`, `booktabs`, `colortbl`, `xcolor`, `enumitem`, `fancyhdr`, `lastpage`, `tcolorbox`, `csquotes`, `biblatex`, `hyperref`
+- **Dependencias para reproducir cálculos:** Python 3.10+ con `pandas` y `scipy`
+
+**Orden exacto de comandos para compilar `TA-IND-02/main.pdf`:**
 
 ```bash
+cd TA-IND-02
 pdflatex main.tex
 biber main
 pdflatex main.tex
 pdflatex main.tex
 ```
 
-### 2. Compilación de la Evaluación de Unidad I (`EV-PRAC-01`)
-Para reproducir el documento `EV-PRAC-01/main.pdf`:
-- **Compilador:** `pdflatex` (distribución TeX Live / MiKTeX) y `bibtex`.
-- **Archivo principal:** `EV-PRAC-01/main.tex`.
-- **Dependencias (paquetes LaTeX):** `inputenc`, `fontenc`, `helvet`, `geometry`, `graphicx`, `array`, `tabularx`, `longtable`, `pdflscape`, `colortbl`, `xcolor`, `enumitem`, `fancyhdr`, `lastpage`, `tcolorbox`, `amsmath`, `natbib`, `url`, `needspace`, `caption`, `hyperref`.
-- **Archivos auxiliares requeridos en la misma carpeta:** `referencias.bib` y `logoband.png` (en caso de usar el encabezado institucional).
-- **Orden de comandos:**
+**Reproducción de cálculos de Kano y correlación de Spearman:**
+
+```bash
+cd TA-IND-02/datos
+python calculos_priorizacion.py
+```
+
+### 2. Evaluación de la Unidad I (`EV-PRAC-01`)
+
+- **Archivo principal:** `EV-PRAC-01/main.tex`
+- **PDF generado:** `EV-PRAC-01/main.pdf`
+- **Compilador LaTeX:** `pdflatex` (TeX Live / MiKTeX) y `bibtex`
+- **Paquetes LaTeX requeridos:** `inputenc`, `fontenc`, `helvet`, `geometry`, `graphicx`, `array`, `tabularx`, `longtable`, `pdflscape`, `colortbl`, `xcolor`, `enumitem`, `fancyhdr`, `lastpage`, `tcolorbox`, `amsmath`, `natbib`, `url`, `needspace`, `caption`, `hyperref`
+- **Archivos auxiliares requeridos en la carpeta:** `referencias.bib` y `logoband.png`
+
+**Orden exacto de comandos para compilar `EV-PRAC-01/main.pdf`:**
 
 ```bash
 cd EV-PRAC-01
@@ -102,32 +130,45 @@ pdflatex main.tex
 pdflatex main.tex
 ```
 
----
+### 3. Compilación de Informes Generales (`biblatex` + `biber`)
 
-## 📚 Estándar de Referencias Bibliográficas
+Para el resto de actividades basadas en `biblatex` (estilo `ieee`):
 
-- Todas las citas y fuentes consultadas siguen estrictamente la norma **IEEE**.
-- Conforme al **Criterio de Piso P4** y la dimensión **D6**, todas las referencias listadas corresponden a obras reales, verificables y vigentes, con sus respectivos autores, año, título, editorial/revista y código DOI/ISBN verificado.
-- **Bibliografía base de la materia:**
-  * ISO/IEC/IEEE 29148:2018 — *Requirements Engineering*.
-  * Klaus Pohl (2025) — *Requirements Engineering: Fundamentals, Principles, and Techniques* (2.ª ed.).
-  * IEEE Computer Society (2024) — *Guide to the SWEBOK v4.0*.
-  * ISO/IEC 25010:2023 — *Product Quality Model*.
+- **Distribución recomendada:** TeX Live 2024+, MiKTeX o MacTeX
+- **Compilador y gestor bibliográfico:** `pdflatex` + `biber`
 
----
-
-## ⚖️ Declaración de Integridad Académica y Uso de IA
-
-Este repositorio opera bajo el **Código de Ética de la ACM** y las políticas de integridad académica del Encuadre:
-
-1. **Autoría propia:** Todo contenido técnico, modelado, redacción y evidencias de campo corresponden a la autoría y análisis del estudiante o del equipo de trabajo.
-2. **Uso ético y declarado de IA:** La inteligencia artificial generativa no sustituye el trabajo que se evalúa. Cualquier empleo de herramientas como apoyo auxiliar (por ejemplo, depuración de errores de compilación de LaTeX o revisión ortográfica) se detalla de forma explícita en cada informe entregado indicando: *herramienta, versión, propósito exacto y método de verificación manual aplicado*.
-3. **Control de indicios de IA:** Se mantiene estricta rigurosidad para descartar referencias artificiales, citas sin respaldo, alucinaciones o textos genéricos desvinculados del caso de estudio real.
+```bash
+pdflatex main.tex
+biber main
+pdflatex main.tex
+pdflatex main.tex
+```
 
 ---
 
-## ⏱️ Política de Commits y Trabajo Anticipado
+## Estándar de Referencias Bibliográficas
 
-En cumplimiento de la Sección 6 del Encuadre y las guías específicas:
-- Las entregas regulares cierran los **sábados a las 23:59** de la semana correspondiente, mientras que las evaluaciones presenciales (`EV-PRAC-01`) se entregan en clase y se digitalizan hasta las **23:59 del mismo día** de la sesión.
-- El historial de control de versiones en Git refleja trabajo sustantivo y distribuido (o separado por commits de evidencia fotográfica y transcripción fiel en el caso de evaluaciones presenciales).
+- Todas las citas y fuentes siguen estrictamente el estilo **IEEE**.
+- Conforme al **Criterio de Piso P4** y la dimensión **D6**, cada referencia corresponde a una obra real y verificable con sus metadatos exactos (autores, año, título, editorial o revista y DOI/ISBN).
+- **Bibliografía base de la asignatura:**
+  - ISO/IEC/IEEE 29148:2018 — *Systems and software engineering — Life cycle processes — Requirements engineering*.
+  - ISO/IEC 25010:2023 — *Systems and software engineering — Product quality model*.
+  - Klaus Pohl (2025) — *Requirements Engineering: Fundamentals, Principles, and Techniques* (2.ª ed.).
+  - IEEE Computer Society (2024) — *Guide to the SWEBOK v4.0*.
+
+---
+
+## Integridad Académica, Protección de Datos y Uso de IA
+
+Este repositorio opera bajo el **Código de Ética de la ACM**, la **Ley Orgánica de Protección de Datos Personales del Ecuador (LOPDP)** y las políticas del Encuadre:
+
+1. **Autoría propia:** El contenido técnico, los modelos, los cálculos y la redacción corresponden a la autoría y verificación del estudiante.
+2. **Protección de datos personales:** Ningún dato personal de terceros ni consentimiento firmado se publica en este repositorio público. Las evidencias originales se custodian en una carpeta institucional privada (`@uteq.edu.ec`) compartida con el docente y se registran únicamente mediante códigos anonimizados y huellas SHA-256 en el archivo `MANIFIESTO.md` correspondiente.
+3. **Uso declarado de IA:** Cualquier empleo auxiliar de herramientas de inteligencia artificial (por ejemplo, revisión ortográfica o depuración de compilación en LaTeX) se declara explícitamente dentro de cada informe entregado indicando herramienta, versión, propósito y verificación realizada.
+
+---
+
+## Política de Commits y Trabajo Anticipado
+
+- Las entregas regulares cierran los **sábados a las 23:59** de la semana correspondiente, mientras que las evaluaciones presenciales (`EV-PRAC-01`) se digitalizan hasta las **23:59 del mismo día** de la sesión.
+- El historial de Git refleja trabajo sustantivo y distribuido en al menos tres días distintos dentro del plazo establecido para cada actividad.
