@@ -1,0 +1,43 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage[margin=1.8cm]{geometry}
+\usepackage{array}
+\usepackage{booktabs}
+
+\begin{document}
+	
+	\section*{Informe de Evaluaci\'on de Pares --- Exposici\'on ISR-401}
+	
+	\noindent
+	\textbf{Evaluador:} JOSE IGNACIO GILCES CARRANZA \hfill \textbf{Equipo del evaluador:} GNV \\
+	\textbf{Equipo evaluado:} Equipo CNRV (Winston Cede\~no, Anthony Naranjo, Freddy Rochina, Jostin V\'elez) \hfill \textbf{Actividad:} GA-SUM-02 (EXP-1) \\
+	\textbf{Fecha:} 02/12/2026 \\
+	\textbf{Tema de la exposici\'on:} Herramientas automatizadas de apoyo a la Ingenier\'ia de Requisitos (Jira + ChatGPT)
+	
+	\vspace{0.4cm}
+	
+	\begin{table}[h!]
+		\centering
+		\renewcommand{\arraystretch}{1.35}
+		\begin{tabular}{|c|p{3.4cm}|c|p{10.5cm}|}
+			\hline
+			\textbf{D} & \textbf{Criterio} & \textbf{Nivel} & \textbf{Evidencia concreta observada} \\ \hline
+			D1 & Cumplimiento gu\'ia & 3 & Presentaron ChatGPT, Jira, demo en vivo sobre NEXORA, comparaci\'on y recomendaci\'on, pero omitieron desarrollar el bloque te\'orico de dos t\'ecnicas de elicitaci\'on (pasos, ventajas y limitaciones). \\ \hline
+			D2 & Fundamentaci\'on conceptual & 3 & Aclararon bien que Jira no elicita requisitos sino que los gestiona, y midieron errores reales de la IA (3 de 10 requisitos con citas err\'oneas), aunque no vincularon conceptos con normas como IEEE 29148 o IREB. \\ \hline
+			D3 & Desarrollo t\'ecnico & 4 & Compararon ambas herramientas con 6 criterios expl\'icitos (actividad, madurez, costo, curva, datos y riesgo) y respaldaron los riesgos con porcentajes de revisi\'on sistem\'atica (66,8\,\% reproducibilidad, 63,4\,\% alucinaciones). \\ \hline
+			D4 & An\'alisis y recomendaci\'on & 4 & Dieron una recomendaci\'on honesta y bien justificada para su contexto: descartar Jira en su PFC actual (2 personas y 10 requisitos) y usar hoja de c\'alculo hasta que el proyecto crezca a 30--40 requisitos. \\ \hline
+			D5 & Comunicaci\'on oral y visual & 4 & Participaron los cuatro integrantes de forma coordinada, repitieron la cadena en vivo (mostrando c\'omo ChatGPT cambi\'o de 10 a 17 requisitos) y declararon la limitaci\'on de entrevistar a un familiar. \\ \hline
+			D6 & Fuentes y cr\'editos & 3 & Trazaron cada requisito (RC-01 a RC-11) a las preguntas de Nexora-01 (ej. P18) y dieron datos de 238 estudios, pero falt\'o mostrar en diapositiva la cita bibliogr\'afica completa de esa revisi\'on. \\ \hline
+			\multicolumn{2}{|r|}{\textbf{Nota sugerida calculada:}} & \textbf{9,0 / 10} & $\frac{10(3) + 20(3) + 15(4) + 20(4) + 25(4) + 10(3)}{4} \times 0,1 = \frac{360}{4} \times 0,1 = 9,0$ \\ \hline
+		\end{tabular}
+	\end{table}
+	
+	\vspace{0.3cm}
+	\noindent\textbf{Retroalimentaci\'on al equipo expositor:}
+	\begin{itemize}
+		\item \textbf{Punto fuerte:} La transparencia al mostrar la falta de reproducibilidad de ChatGPT en vivo (pasando de 10 a 17 requisitos con el mismo prompt) y el an\'alisis cr\'itico para no sobrecomplicar su PFC usando Jira con apenas 10 requisitos.
+		\item \textbf{Aspecto a mejorar:} Incorporar la comparativa formal de dos t\'ecnicas de elicitaci\'on (m\'as all\'a de mencionar las notas de entrevista) y colocar las referencias bibliogr\'aficas completas en las diapositivas de datos estad\'isticos.
+	\end{itemize}
+	
+\end{document}
