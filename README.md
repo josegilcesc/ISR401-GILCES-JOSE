@@ -38,6 +38,17 @@ ISR401-GILCES-JOSE/
 │       ├── hoja-03.jpg
 │       └── hoja-04.jpg
 │
+├── EV-PRAC-02/                        # Evaluación de la Unidad I y II
+│   ├── main.tex                       # Transcripción fiel de la prueba escrita a mano
+│   ├── main.pdf                       # PDF compilado desde main.tex
+│   ├── referencias.bib                # Bibliografía utilizada en la plantilla
+│   ├── logoband.png                   # Recurso gráfico institucional de la portada
+│   └── evidencias/                    # Fotografías originales de las hojas escritas a mano
+│       ├── hoja-01.jpg
+│       ├── hoja-02.jpg
+│       ├── hoja-03.jpg
+│       └── hoja-04.jpg
+│
 ├── TA-IND-02/                         # Trabajo individual: priorización (Dominio N.º 6 - Cacao)
 │   ├── main.tex                       # Informe principal en LaTeX
 │   ├── main.pdf                       # PDF compilado desde main.tex
